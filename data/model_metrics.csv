@@ -1,0 +1,10 @@
+Method,RMSE,MAE,R2_returns,DM_p_value_vs_naive
+Naive,5.7772,3.9862,0.0000,
+Drift,5.7782,3.9816,0.0014,0.6156
+Moving average (20 days),14.8646,10.8691,-4.6863,0.0000
+Simple exponential smoothing,5.7916,4.0123,0.0139,0.2799
+"ARIMA(2,1,0)",5.8305,4.0325,-0.0075,0.4034
+"ARMA(1,0) own past only",5.8262,4.0268,0.0009,0.9324
+"ARMAX(1,0) 7 predictors",5.8069,4.0191,0.0107,0.4049
+Ridge,5.8680,4.0646,-0.0166,0.2008
+Gradient boosting,5.8236,4.0240,-0.0071,0.4637
