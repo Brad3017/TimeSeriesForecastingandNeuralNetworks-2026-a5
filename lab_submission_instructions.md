@@ -4,7 +4,7 @@
 
 ## Student Details
 
-**Name of the team on GitHub Classroom:**202604-A5**
+**Name of the team on GitHub Classroom:** 202604-A5
 
 **Team Member Contributions:**
 
